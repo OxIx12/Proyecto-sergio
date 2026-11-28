@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sergio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-wrapper">
+    <!-- Encabezado -->
+    <header class="chat-header">
+      <div class="avatar">S</div>
+      <div class="header-info">
+        <span class="header-name">Sergio</span>
+        <span class="header-status" id="header-status">en línea</span>
+      </div>
+    </header>
+
+    <!-- Área de mensajes -->
+    <main class="messages" id="messages"></main>
+
+    <!-- Indicador "escribiendo…" -->
+    <div class="typing-bar" id="typing-bar" aria-live="polite">
+      <span class="typing-dot"></span>
+      <span class="typing-dot"></span>
+      <span class="typing-dot"></span>
+      <span class="typing-label">Sergio está escribiendo</span>
+    </div>
+
+    <!-- Entrada -->
+    <footer class="input-area">
+      <textarea
+        id="msg-input"
+        class="msg-input"
+        placeholder="Escribe un mensaje…"
+        rows="1"
+        autocomplete="off"
+        spellcheck="true"
+      ></textarea>
+      <button id="send-btn" class="send-btn" aria-label="Enviar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

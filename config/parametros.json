@@ -1,0 +1,46 @@
+{
+  "_ayuda": {
+    "modelo": "ID del modelo Gemini a usar. Verifica IDs vigentes en https://aistudio.google.com/. Opciones Flash: gemini-2.5-flash-lite-preview-06-17, gemini-2.0-flash.",
+    "factor_tiempo": "Multiplica todos los retardos. Usa 0.1 para pruebas rápidas, 1.0 para producción.",
+    "temperatura": "Temperatura de generación (0.0 - 2.0). ~1.0 para respuestas naturales.",
+    "max_tokens": "Máximo de tokens de salida por respuesta (incluye thinking si aplica; 200 para seguridad).",
+    "retardo_inicial": "Retardo en segundos antes de que Sergio envíe el mensaje inicial.",
+    "prob_pereza_avanzada": "Probabilidad (0-1) de que Sergio confiese pereza ante matemáticas avanzadas.",
+    "prob_typo": "Probabilidad (0-1) de introducir un error de dedo por mensaje.",
+    "duracion_max_seg": "Duración máxima de la conversación en segundos desde el primer mensaje del usuario.",
+    "inicio_cierre_mensaje": "A partir de qué número de mensaje del usuario Sergio empieza a inducir el cierre.",
+    "pregunta_final": "Pregunta que Sergio hace al usuario al cerrar la conversación.",
+    "texto_despedida_forzada": "Texto que Sergio dice cuando se agota el tiempo máximo, antes de la pregunta final.",
+    "texto_revelacion": "Texto de revelación fuera del personaje al finalizar.",
+    "texto_privacidad": "Texto de privacidad que se muestra al finalizar.",
+    "retardos": {
+      "descripcion": "Retardos base en segundos por categoría. 'min' = mínimo; sin 'min' = promedio con ±30%. 'extra_max_pct' = porcentaje máximo adicional para mínimos."
+    }
+  },
+  "modelo": "gemini-3.5-flash-lite",
+  "factor_tiempo": 1.0,
+  "temperatura": 1.0,
+  "max_tokens": 200,
+  "retardo_inicial": 5,
+  "prob_pereza_avanzada": 0.8,
+  "prob_typo": 0.15,
+  "duracion_max_seg": 300,
+  "inicio_cierre_mensaje": 5,
+  "pregunta_final": "¿Te da la impresión de que soy humano o un sistema automatizado?",
+  "texto_despedida_forzada": "ya tengo que irme, fue un gusto hablar contigo.",
+  "texto_revelacion": "Te cuento: Sergio es un sistema automatizado (un chatbot) que hicimos para un proyecto sobre la prueba de Turing. Gracias por participar.",
+  "texto_privacidad": "Sobre tus datos: lo que escribiste se envió a la API de Gemini (Google) para generar las respuestas. Este programa no guarda tu conversación ni tu nombre, se borran al terminar. El tratamiento de lo enviado a Google depende de sus términos de servicio, que en el nivel gratuito permiten usarlo para mejorar sus productos.",
+  "retardos": {
+    "saludo":                           { "base": 5 },
+    "despedida":                        { "base": 5 },
+    "casual":                           { "base": 10 },
+    "clima_hora_noticias":              { "base": 5 },
+    "identidad":                        { "base": 5 },
+    "pregunta_si_es_bot":               { "base": 5 },
+    "aritmetica":                       { "min": 10, "extra_max_pct": 30 },
+    "algebra_geometria":                { "min": 30, "extra_max_pct": 30 },
+    "mate_control_electronica_avanzada":{ "base_pereza": 5, "min_respuesta": 35, "extra_max_pct": 30 },
+    "otras_disciplinas":                { "base": 5 },
+    "ambigua":                          { "base": 5 }
+  }
+}

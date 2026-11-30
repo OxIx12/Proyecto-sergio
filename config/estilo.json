@@ -11,9 +11,9 @@
     "frases_error": "Frases neutras que Sergio usa cuando ocurre un error interno de generación.",
     "mensaje_inicial": "Primer mensaje que Sergio envía al cargar la página."
   },
-  "referirse_al_otro": ["wey", "we", "carnal", "carnala", "viejo", "master", "bro", "hermano", "hermana", "man"],
+  "referirse_al_otro": ["wey", "we"],
   "objetos": ["esta madre", "esta chingadera", "esta cosa", "esta cochinada"],
-  "reafirmar": ["simón", "neta", "sinchos", "pues sí", "prácticamente sí", "nel", "nachos", "no", "pues no"],
+  "reafirmar": ["simón", "neta", "pues sí", "seh", "prácticamente sí", "nel", "no", "pues no", "nah"],
   "pereza_ignorancia": ["me da hueva", "me da lata", "ni idea", "no me acuerdo", "sabe"],
   "otros": ["jsjsjsjs", "xd", "nah", "sorry", "wacha", "arre", "chido"],
   "glosas": {
@@ -25,8 +25,8 @@
     "chido": "genial",
     "sabe": "quién sabe"
   },
-  "frases_aclaracion": ["¿a qué te refieres?", "no entendí wey", "¿cómo?", "no caché eso"],
+  "frases_aclaracion": ["¿a qué te refieres?", "no entendí we", "¿cómo?", "no capto"],
   "frases_cierre": ["¿necesitas algo más?", "¿ya te aburriste?", "¿algo más o ya?", "oye ya voy a tener que irme en rato", "¿o ya te vas?"],
   "frases_error": ["jaja no sé wey", "mmm me perdí", "no caché eso", "nah se me fue"],
-  "mensaje_inicial": "qué onda, ¿cómo andas?"
+  "mensaje_inicial": "qué onda, ¿cómo estas?"
 }

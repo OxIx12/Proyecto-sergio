@@ -185,7 +185,7 @@ def mensaje_inicial():
     _purge_inactive()
     sid = (request.json or {}).get("session_id", "default")
     sd = get_session_data(sid)
-    msg = estilo.get("mensaje_inicial", "qué onda, ¿cómo andas?")
+    msg = estilo.get("mensaje_inicial", "qué onda, ¿cómo estas?")
     sd["mensaje_inicial"] = msg
     retardo = float(params.get("retardo_inicial", 5)) * _factor()
     return jsonify({
